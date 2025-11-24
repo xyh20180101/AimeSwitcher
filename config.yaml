@@ -1,0 +1,7 @@
+﻿AimeFile: D:\SDEZ\DEVICE\aime.txt
+LongPressDuration: 1000
+Mappings:
+  0xA1: 10000000000000000000
+  0xA3: 10000000000000000001
+
+# https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
