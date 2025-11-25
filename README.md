@@ -20,9 +20,9 @@ Mappings:
 ```
 键码可查阅<https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes>
 
-2. 在原先的`start.bat`开头插入执行本程序的命令
+2. 在原先的`start.bat`开头插入执行本程序的命令（将xxx替换为实际目录）
 ```bat
-start "" D:\xxx\AimeSwitcher.exe
+start "" /d "D:\xxx" "D:\xxx\AimeSwitcher.exe"
 ```
 
 3. 主界面长按卡号对应的键即可，无需再长按enter
